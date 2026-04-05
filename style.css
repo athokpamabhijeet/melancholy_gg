@@ -1,0 +1,27 @@
+html{
+scroll-behavior:smooth;
+}
+
+body{
+    font-family: Georgia, serif;
+    background:rgb(205, 199, 199);
+    color:black;
+    max-width:700px;
+    margin:auto;
+    padding:60px 20px;
+    line-height:1.7;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+h2{
+    font-size:26px;
+    margin-top:60px;
+}
+
+p{
+    font-size:18px;
+}
